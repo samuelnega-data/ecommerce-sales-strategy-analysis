@@ -1,2 +1,2 @@
-### Ecommerce Sales Strategy Analysis
+# Ecommerce Sales Strategy Analysis
 #### Introduction
